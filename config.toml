@@ -1,0 +1,8 @@
+# ASX_Bets Daily Top 10 Tickers - configuration
+SUBREDDIT = "ASX_Bets"
+THREAD_TITLE_KEYWORDS = ["daily"]
+TOP_N = 10
+COUNT_ONCE_PER_COMMENT = true
+POST_TO_REDDIT = false
+MIN_DELAY_SECONDS = 2
+MAX_DELAY_SECONDS = 5

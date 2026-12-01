@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Bot runtime data (threads, history, prices, reports)
+data/
+reports/
+logs/
+manual/
+browser_profile/
+*.sqlite
+*.sqlite-*
+
+# Secrets and local credentials
+.env
+.env.*
+secrets.*
+*keychain*
+*.pem
+*.key
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
